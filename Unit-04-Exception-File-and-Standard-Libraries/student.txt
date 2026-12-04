@@ -1,0 +1,7 @@
+Student Name: Parima 
+Roll Number: 32
+Course: MCA
+
+Student Name: Sneha
+Roll Number: 11
+Course: MCA
